@@ -837,4 +837,4 @@ if __name__ == "__main__":
     main()
     st.sidebar.success("✅ Connected to Real Estate Network")
 st.sidebar.markdown("### 📞 Contact Expert")
-st.sidebar.link_button("Chat on WhatsApp", "https://wa.me/916268861246")
+st.sidebar.link_button("Chat on WhatsApp", "https://wa.me/91xxxxxxxxx")
